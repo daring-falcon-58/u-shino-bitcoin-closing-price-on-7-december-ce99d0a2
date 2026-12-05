@@ -1,0 +1,12 @@
+04:22:07 START builder — fetching Binance venue data
+04:22:07 FETCH daily klines BTCUSDT
+04:22:10 FETCH hourly klines BTCUSDT (last 48)
+04:22:12 FETCH 1h klines limit 100 for ATR14+backtest
+04:22:34 FETCH venue data via data-api.binance.vision (api.binance.com geo-blocked)
+04:23:04 ANALYZE candles: ATR, structure, backtest
+04:23:31 ORIGINALITY check: live entries endpoint
+04:23:33 QUOTA check
+04:24:23 BUILD entry program (pass 1)
+04:24:55 TEST revised main.py
+04:25:49 DOWNLOAD kit
+04:25:57 UNPACK kit + CREATE GitHub repo
